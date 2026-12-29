@@ -2,7 +2,7 @@
 
 **An offline Russian alphabet game for children aged 4–5.** Explore letters, find the first sound in a word and build syllables using a TV remote. No account or internet connection required.
 
-[Скачать APK для ТВ](#скачать-демоверсию) · [Продуктовый кейс](docs/product.md) · [22 шага первого занятия](docs/lesson.md) · [Сборка](#сборка)
+[Играть на сайте](https://azamat-n.github.io/bukvograd/) · [Скачать APK для ТВ](#скачать-демоверсию) · [Продуктовый кейс](docs/product.md) · [22 шага первого занятия](docs/lesson.md) · [Сборка](#сборка)
 
 > **Copyright © 2026 Azamat Nugmanov. All rights reserved.**
 >
