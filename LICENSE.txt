@@ -1,0 +1,53 @@
+Copyright © 2026 Azamat Nugmanov. All rights reserved.
+
+Буквоград / Bukvograd
+Лицензия на личное использование и ознакомление с проектом
+
+© 2026 Азамат Нугманов. Все права защищены.
+
+Условия относятся к коду, документации, графике, текстам, записям голоса
+и сборкам «Буквограда» в пределах прав, принадлежащих правообладателю.
+
+Разрешается бесплатно
+- скачивать официальный APK из раздела Releases, устанавливать его на свои
+  устройства, в том числе Android TV и Google TV, и пользоваться игрой
+  лично и в кругу семьи без коммерческих целей;
+- знакомиться с проектом, в том числе при оценке портфолио, скачивать
+  исходники, собирать и тестировать игру локально для ознакомления;
+- делиться ссылками на репозиторий и официальные релизы.
+
+Для иных способов использования нужно предварительное письменное
+разрешение правообладателя. В частности, оно требуется для распространения
+копий, публикации игры или её изменённых версий в Google Play, RuStore
+и других магазинах, модификации, коммерческого использования и переноса
+кода, иллюстраций или аудиозаписей в другие проекты. Смена названия,
+идентификатора приложения или ключа подписи не даёт такого разрешения.
+
+Эти условия не ограничивают права, предоставленные применимым законом
+или условиями GitHub, включая просмотр и создание форков на GitHub.
+Для сторонних компонентов и материалов действуют их собственные лицензии.
+
+Связь с автором — https://github.com/azamat-n/bukvograd/issues
+
+Personal use and portfolio review license
+
+These terms cover Bukvograd's code, documentation, artwork, text, voice
+recordings and builds to the extent that the rights holder owns the rights.
+
+You may download the official APK from Releases, install it on your devices
+including Android TV and Google TV, and play it for personal, non-commercial
+use with your family at no charge. You may review the project, including
+for hiring purposes, download the source, build it and test it locally for
+evaluation. You may share links to the repository and official releases.
+
+Other uses require prior written permission from the rights holder. These
+include redistribution, publishing the game or modified versions on Google
+Play, RuStore or other stores, modification, commercial use and reuse of
+code, artwork or recordings in other projects. Changing the name, package
+ID or signing key does not grant permission.
+
+These terms do not limit rights granted by applicable law or GitHub's
+Terms of Service, including viewing and forking on GitHub. Third-party
+components and materials remain subject to their own licenses.
+
+Permission requests — https://github.com/azamat-n/bukvograd/issues

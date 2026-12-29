@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Буквоград — азбука с Тучей для Android TV</title>
+<meta name="description" content="Игра для детей 4–5 лет на Android TV и Google TV. Знакомьтесь с буквами и собирайте слова вместе с кошечкой Тучей. Попробуйте пять заданий прямо на сайте.">
+<meta name="theme-color" content="#fffaf0">
+<meta property="og:image" content="https://azamat-n.github.io/bukvograd/media/screen-hunt.png">
+<meta property="og:title" content="Буквоград — азбука с Тучей для Android TV">
+<link rel="icon" href="media/tucha1.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<header class="wrap"><a class="brand" href="#top"><img src="media/tucha1.png" alt="">Буквоград</a>
+<nav><a href="#play">Попробовать</a><a href="#inside">Об игре</a><a href="#faq">Родителям</a></nav>
+<a class="button dark" href="#install"><svg><use href="#down"/></svg> Скачать APK</a></header>
+<main id="top">
+<section class="hero wrap"><div class="copy">
+<div class="tag"><span>★</span> Для детей 4–5 лет</div>
+<h1>Буквоград</h1>
+<h2>Азбука с Тучей <br>на большом экране</h2>
+<p>Кошечка Туча читает задания вслух. Ребёнок находит буквы, угадывает картинки и собирает слова с помощью пульта.</p>
+<div class="actions"><a class="button sunny" href="#play"><span class="play"></span>Играть на сайте</a><a class="more" href="#install">Установить на ТВ <span>↘</span></a></div>
+</div>
+<div class="scene">
+<div class="land"></div><div class="shadow"></div>
+<button id="cat" aria-label="Послушать приветствие Тучи"><img src="media/tucha1.png" alt="Кошечка Туча"><span><svg><use href="#sound"/></svg>Привет!</span></button>
+<div aria-hidden="true"><i class="tile a">А</i><i class="tile b">Б</i><i class="tile v">В</i><b class="spark">✦</b><b class="spark two">✦</b></div></div>
+</section>
+<div class="facts wrap"><div><strong>33</strong>буквы</div><div><strong>109</strong>картинок</div><div><strong>8</strong>занятий</div><div><strong>280</strong>аудиозаписей</div></div>
+<section id="play" class="band"><div class="wrap">
+<div class="kicker">Мини-игра · Звуковая охота</div>
+<h2 id="question">Что начинается со звука А?</h2>
+<div class="controls"><button id="speak"><svg><use href="#sound"/></svg> Послушать вопрос</button><span id="score"></span></div>
+<div id="choices"></div>
+<div class="result"><p id="feedback" aria-live="polite"></p><button id="next" class="button sunny" hidden>Дальше →</button></div>
+<noscript>Для мини-игры нужен JavaScript. Скачать игру для телевизора можно ниже.</noscript>
+</div></section>
+<section class="wrap gallery" id="inside">
+<div class="kicker">На экране телевизора</div><h2>Как устроена игра</h2>
+<div class="viewer">
+<div><img id="screen" src="media/screen-grid.png" alt="Азбука на экране телевизора" width="1920" height="1080" loading="lazy"></div>
+<div class="info"><div id="number"></div><h3 id="title"></h3><p id="desc"></p>
+<div class="arrows"><button aria-label="Предыдущий кадр" id="prev">←</button><button aria-label="Следующий кадр" id="forward">→</button></div></div></div>
+</section>
+<section class="wrap" id="install"><div class="panel">
+<div><div class="kicker">Android TV и Google TV · Android 8.0+</div>
+<h2>Буквоград для ТВ</h2>
+<p>Бесплатная демоверсия 1.1.0 с восемью занятиями. Без рекламы и покупок. После установки интернет не нужен.</p>
+<a class="button sunny" href="https://github.com/azamat-n/bukvograd/releases/download/v1.1.0-demo/Bukvograd-1.1.0-demo.apk"><svg><use href="#down"/></svg> Скачать APK · 35,3 МБ</a>
+<p class="small"><a href="https://github.com/azamat-n/bukvograd/releases/tag/v1.1.0-demo">Релиз и SHA-256 на GitHub</a></p></div>
+<figure><img src="media/qr.png" alt="QR-код этой страницы"><figcaption>Открыть на телефоне</figcaption></figure>
+</div>
+<h3>Как установить с флешки</h3>
+<ol><li>Скачайте APK на компьютер и скопируйте файл на USB-флешку.</li>
+<li>Подключите флешку к телевизору или приставке с Android TV. Найдите APK в файловом менеджере и откройте его.</li>
+<li>Если система запросит разрешение на установку из этого источника, дайте его файловому менеджеру на время установки. После установки отключите разрешение.</li></ol>
+<p>Откройте «Буквоград» в списке приложений. На кнопке «Играть» выберите занятие стрелками ← → и нажмите OK.</p>
+</section>
+<section class="wrap" id="faq"><div class="kicker">Родителям</div><h2>Частые вопросы</h2>
+<details><summary>Нужно ли ребёнку уметь читать?</summary><p>Нет. Туча озвучивает задания и названия картинок. Покажите ребёнку стрелки и кнопку OK на пульте. Стрелка вверх во время задания повторяет вопрос.</p></details>
+<details><summary>Можно ли сделать перерыв?</summary><p>Нажмите «Назад» для паузы. У каждого из восьми занятий есть закладка. Прогресс хранится на устройстве в одном семейном профиле.</p></details>
+<details><summary>Как посмотреть итоги и ограничить время игры?</summary><p>На паузе или на экране со звездой нажмите ↑. В итогах видно, где понадобилась подсказка. В разделе «Для родителей» можно ограничить количество занятий в день. В занятии 22 задания и до трёх повторений.</p></details>
+<details><summary>Подойдёт ли любой Smart TV?</summary><p>APK рассчитан на Android TV и Google TV с Android 8.0 или новее. Для телевизора с Tizen или webOS понадобится совместимая Android TV приставка. Демосборка пока не проверена на физическом телевизоре.</p></details>
+<details><summary>Какие данные собирает игра?</summary><p>Игра работает без регистрации, не записывает голос ребёнка и не отправляет результаты разработчику. <a href="privacy.html">Политика конфиденциальности игры</a>.</p></details>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Азамат Нугманов</span><a href="privacy.html">Конфиденциальность</a><a href="LICENSE.txt">Условия использования</a><a href="https://github.com/azamat-n/bukvograd">GitHub ↗</a></div></footer>
+</body></html>
