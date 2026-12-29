@@ -1,3 +1,4 @@
+// Copyright © 2026 Azamat Nugmanov. All rights reserved. See LICENSE.
 package ru.bukvograd
 
 import android.media.MediaPlayer

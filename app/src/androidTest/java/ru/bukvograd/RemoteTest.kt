@@ -1,3 +1,4 @@
+// Copyright © 2026 Azamat Nugmanov. All rights reserved. See LICENSE.
 package ru.bukvograd
 import android.content.Intent
 import android.view.KeyEvent

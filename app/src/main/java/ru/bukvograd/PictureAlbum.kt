@@ -1,3 +1,4 @@
+// Copyright © 2026 Azamat Nugmanov. All rights reserved. See LICENSE.
 package ru.bukvograd
 
 /** A separate, non-scoring cursor. No checkpoint or lesson is mutated by browsing. */

@@ -2,7 +2,11 @@
 
 **An offline Russian alphabet game for children aged 4–5.** Explore letters, find the first sound in a word and build syllables using a TV remote. No account or internet connection required.
 
-[Продуктовый кейс](docs/product.md) · [22 шага первого занятия](docs/lesson.md) · [Сборка](#сборка)
+[Скачать APK для ТВ](#скачать-демоверсию) · [Продуктовый кейс](docs/product.md) · [22 шага первого занятия](docs/lesson.md) · [Сборка](#сборка)
+
+> **Copyright © 2026 Azamat Nugmanov. All rights reserved.**
+>
+> APK можно установить для себя и своей семьи. Код можно изучать и собирать локально для оценки. Для распространения копий, публикации в магазинах и коммерческого использования требуется письменное разрешение. [Условия использования / License](LICENSE)
 
 ![Выбор картинки по первому звуку](docs/hunt.png)
 
