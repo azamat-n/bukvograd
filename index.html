@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Буквоград — азбука с Тучей для Android TV</title>
-<meta name="description" content="Игра для детей 4–5 лет на Android TV и Google TV. Знакомьтесь с буквами и собирайте слова вместе с кошечкой Тучей. Попробуйте пять заданий прямо на сайте.">
+<meta name="description" content="Игра для детей 4–5 лет на Android TV и Google TV. Знакомьтесь с буквами и собирайте слова вместе с кошечкой Тучей. Все 33 буквы и 8 занятий доступны прямо на сайте.">
 <meta name="theme-color" content="#fffaf0">
 <meta property="og:image" content="https://azamat-n.github.io/bukvograd/media/screen-hunt.png">
 <meta property="og:title" content="Буквоград — азбука с Тучей для Android TV">
 <link rel="icon" href="media/tucha1.png">
-<link rel="stylesheet" href="style.css">
-<script defer src="app.js"></script>
+<link rel="stylesheet" href="style.css?v=33">
+<script defer src="course.js?v=33"></script>
+<script defer src="app.js?v=33"></script>
 </head>
 <body>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
@@ -18,7 +19,7 @@
 <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </defs></svg>
 <header class="wrap"><a class="brand" href="#top"><img src="media/tucha1.png" alt="">Буквоград</a>
-<nav><a href="#play">Попробовать</a><a href="#inside">Об игре</a><a href="#faq">Родителям</a></nav>
+<nav><a href="#play">Играть</a><a href="#inside">Об игре</a><a href="#faq">Родителям</a></nav>
 <a class="button dark" href="#install"><svg><use href="#down"/></svg> Скачать APK</a></header>
 <main id="top">
 <section class="hero wrap"><div class="copy">
@@ -35,12 +36,25 @@
 </section>
 <div class="facts wrap"><div><strong>33</strong>буквы</div><div><strong>109</strong>картинок</div><div><strong>8</strong>занятий</div><div><strong>280</strong>аудиозаписей</div></div>
 <section id="play" class="band"><div class="wrap">
-<div class="kicker">Мини-игра · Звуковая охота</div>
-<h2 id="question">Что начинается со звука А?</h2>
-<div class="controls"><button id="speak"><svg><use href="#sound"/></svg> Послушать вопрос</button><span id="score"></span></div>
+<div id="school">
+<div id="menu">
+<div class="kicker">Полный курс · 33 буквы</div>
+<h2>Выбери занятие</h2>
+<div id="lessons"></div>
+<button class="button dark" id="alphabet">Открыть азбуку →</button>
+<p class="small" id="storage">Закладки и звёзды сохраняются в этом браузере.</p>
+</div>
+<div id="activity" hidden>
+<div class="toolbar"><button id="back">← Занятия</button><span id="score"></span>
+<button id="speak" aria-label="Повторить озвучку"><svg><use href="#sound"/></svg> Повторить</button></div>
+<progress id="progress" max="22" aria-label="Прогресс занятия"></progress>
+<h2 id="question" aria-live="polite"></h2>
+<div id="example"></div>
 <div id="choices"></div>
 <div class="result"><p id="feedback" aria-live="polite"></p><button id="next" class="button sunny" hidden>Дальше →</button></div>
-<noscript>Для мини-игры нужен JavaScript. Скачать игру для телевизора можно ниже.</noscript>
+</div>
+</div>
+<noscript>Для игры в браузере нужен JavaScript. Скачать игру для телевизора можно ниже.</noscript>
 </div></section>
 <section class="wrap gallery" id="inside">
 <div class="kicker">На экране телевизора</div><h2>Как устроена игра</h2>
@@ -52,9 +66,10 @@
 <section class="wrap" id="install"><div class="panel">
 <div><div class="kicker">Android TV и Google TV · Android 8.0+</div>
 <h2>Буквоград для ТВ</h2>
-<p>Бесплатная демоверсия 1.1.0 с восемью занятиями. Без рекламы и покупок. После установки интернет не нужен.</p>
-<a class="button sunny" href="https://github.com/azamat-n/bukvograd/releases/download/v1.1.0-demo/Bukvograd-1.1.0-demo.apk"><svg><use href="#down"/></svg> Скачать APK · 35,3 МБ</a>
-<p class="small"><a href="https://github.com/azamat-n/bukvograd/releases/tag/v1.1.0-demo">Релиз и SHA-256 на GitHub</a></p></div>
+<p>Полная версия 1.1.0. Все 33 буквы и 8 занятий бесплатно. Без рекламы и покупок. После установки интернет не нужен.</p>
+<a class="button sunny" href="releases/Bukvograd-1.1.0.apk" download="Bukvograd-1.1.0.apk"><svg><use href="#down"/></svg> Скачать APK · 33,4 МБ</a>
+<p class="small">Если у вас есть демоверсия, полная игра установится отдельно. Прогресс из демоверсии и браузера не переносится.</p>
+<p class="small"><a href="releases/SHA256SUMS.txt">Контрольная сумма SHA-256</a></p></div>
 <figure><img src="media/qr.png" alt="QR-код этой страницы"><figcaption>Открыть на телефоне</figcaption></figure>
 </div>
 <h3>Как установить с флешки</h3>
@@ -64,10 +79,11 @@
 <p>Откройте «Буквоград» в списке приложений. На кнопке «Играть» выберите занятие стрелками ← → и нажмите OK.</p>
 </section>
 <section class="wrap" id="faq"><div class="kicker">Родителям</div><h2>Частые вопросы</h2>
+<details><summary>Как играть в браузере?</summary><p>Выберите любое из восьми занятий или откройте азбуку с картинками. Нажимайте на карточки мышью или пальцем. Стрелки переключают карточки, Enter выбирает ответ. В азбуке нажмите на картинку, чтобы услышать слово. Дневной лимит и родительские настройки доступны в версии для ТВ.</p></details>
 <details><summary>Нужно ли ребёнку уметь читать?</summary><p>Нет. Туча озвучивает задания и названия картинок. Покажите ребёнку стрелки и кнопку OK на пульте. Стрелка вверх во время задания повторяет вопрос.</p></details>
 <details><summary>Можно ли сделать перерыв?</summary><p>Нажмите «Назад» для паузы. У каждого из восьми занятий есть закладка. Прогресс хранится на устройстве в одном семейном профиле.</p></details>
 <details><summary>Как посмотреть итоги и ограничить время игры?</summary><p>На паузе или на экране со звездой нажмите ↑. В итогах видно, где понадобилась подсказка. В разделе «Для родителей» можно ограничить количество занятий в день. В занятии 22 задания и до трёх повторений.</p></details>
-<details><summary>Подойдёт ли любой Smart TV?</summary><p>APK рассчитан на Android TV и Google TV с Android 8.0 или новее. Для телевизора с Tizen или webOS понадобится совместимая Android TV приставка. Демосборка пока не проверена на физическом телевизоре.</p></details>
+<details><summary>Подойдёт ли любой Smart TV?</summary><p>APK рассчитан на Android TV и Google TV с Android 8.0 или новее. Для телевизора с Tizen или webOS понадобится совместимая Android TV приставка. Эту сборку мы не проверяли на физическом телевизоре.</p></details>
 <details><summary>Какие данные собирает игра?</summary><p>Игра работает без регистрации, не записывает голос ребёнка и не отправляет результаты разработчику. <a href="privacy.html">Политика конфиденциальности игры</a>.</p></details>
 </section>
 </main>
