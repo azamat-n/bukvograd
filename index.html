@@ -12,6 +12,8 @@
 <link rel="stylesheet" href="style.css?v=33">
 <script defer src="course.js?v=33"></script>
 <script defer src="app.js?v=33"></script>
+<link rel="stylesheet" href="install-prompt.css?v=1">
+<script defer src="install-prompt.js?v=1"></script>
 </head>
 <body>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
@@ -69,7 +71,15 @@
 <p>Полная версия 1.1.0. Все 33 буквы и 8 занятий бесплатно. Без рекламы и покупок. После установки интернет не нужен.</p>
 <a class="button sunny" href="releases/Bukvograd-1.1.0.apk" download="Bukvograd-1.1.0.apk"><svg><use href="#down"/></svg> Скачать APK · 33,4 МБ</a>
 <p class="small">Если у вас есть демоверсия, полная игра установится отдельно. Прогресс из демоверсии и браузера не переносится.</p>
-<p class="small"><a href="releases/SHA256SUMS.txt">Контрольная сумма SHA-256</a></p></div>
+<p class="small"><a href="releases/SHA256SUMS.txt">Контрольная сумма SHA-256</a></p>
+<div id="agent-install" data-game="buk" hidden>
+<h3>Установка с ИИ-агентом</h3>
+<p>Вставьте промпт в локальный агент с доступом к терминалу. Компьютер и ТВ должны быть в одной домашней сети.</p>
+<label><input type="checkbox"> Установить обе игры</label><p class="both-note" hidden>Агент сначала откроет «Квиз для друзей», затем вернётся к игре с этой страницы.</p>
+<button type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></svg>Скопировать промпт для установки</button>
+<div role="status" aria-live="polite"></div>
+<details><summary>Посмотреть промпт</summary><textarea readonly rows="9" aria-label="Промпт для установки на Android TV"></textarea></details>
+</div></div>
 <figure><img src="media/qr.png" alt="QR-код этой страницы"><figcaption>Открыть на телефоне</figcaption></figure>
 </div>
 <h3>Как установить с флешки</h3>
